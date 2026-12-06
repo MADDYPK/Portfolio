@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next'
 import { content } from '@/lib/content'
 
+export const dynamic = 'force-static'
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${content.name} — ${content.role}`,
