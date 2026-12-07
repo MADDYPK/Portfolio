@@ -70,7 +70,7 @@ export const content = {
     { icon: 'work', text: 'Vertex Customs Founder' },
     { icon: 'api', text: 'ESX Framework Jr. Dev' },
     { icon: 'play', text: 'VegaCity Roleplay Dev' },
-    { icon: 'award', text: '25+ Projects Â· 0.00ms Idle' },
+    { icon: 'award', text: '25+ Projects - 0.00ms Idle' },
   ] satisfies { icon: FactIconName; text: string }[],
   stats: [
     { value: '4+', label: 'Years Experience' },
